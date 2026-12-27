@@ -2,6 +2,10 @@
 
 > **Short, voice-first lessons. Conversational phrases. No textbook grammar.**
 
+![A Hindi lesson: two listening questions, then a spoken phrase gets feedback](docs/demo.gif)
+
+*The spoken answer is a synthetic voice.*
+
 ---
 
 ## What Is This?
