@@ -1,10 +1,8 @@
+<table align="right"><tr><td><img width="400" src="docs/demo.gif" alt="A Hindi lesson: two listening questions, then a spoken phrase gets feedback"><br><sub>The spoken answer is a synthetic voice.</sub></td></tr></table>
+
 # 🇮🇳 Indian Duolingo — Learn Indian Languages
 
 > **Short, voice-first lessons. Conversational phrases. No textbook grammar.**
-
-![A Hindi lesson: two listening questions, then a spoken phrase gets feedback](docs/demo.gif)
-
-*The spoken answer is a synthetic voice.*
 
 ---
 
